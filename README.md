@@ -1,8 +1,12 @@
 # print("Hello world!")
 
-- 👋 Hi, I’m @Mikox0
-- 👀 I’m interested in programming.
-- 🌱 I’m currently learning **lua**, **C** and **python**.<!--**.py**, **.lua**, **.js** and **.css**-->
+I do everything and nothing at the same time.
+
+_huh_
+
+<!-- - 👋 Hi, I’m @Mikox0-->
+<!-- - 👀 I’m interested in programming.-->
+<!-- - 🌱 I’m currently learning **lua**, **C** and **python**.**.py**, **.lua**, **.js** and **.css**-->
 <!-- - 💻 I’m currently working on a Roblox game.FiveM, Minecraft servers and Indie game-->
 <!-- - 📫 How to reach me: -->
 
